@@ -1,0 +1,5 @@
+<svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M4 14c2.8 2.4 6 2.4 8.8 0S18 11.6 21 14" stroke="rgba(13,20,24,.70)" stroke-width="2.2" stroke-linecap="round"></path>
+                    <path d="M4 10c2.8 2.4 6 2.4 8.8 0S18 7.6 21 10" stroke="rgba(13,20,24,.55)" stroke-width="2.2" stroke-linecap="round"></path>
+                    <path d="M12 6c.6 1 1.2 2 1.2 3.2A1.2 1.2 0 0112 10.4a1.2 1.2 0 01-1.2-1.2C10.8 8 11.4 7 12 6z" fill="rgba(255,176,32,.22)"></path>
+                  </svg>

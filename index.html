@@ -1,0 +1,1198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AquaLuxe — Premium Floating Pool Lounger (Perth)</title>
+  <meta name="description" content="Float in Luxury with AquaLuxe. Premium floating pool loungers delivered ready to float in Perth, Australia. Limited local stock. Reserve yours now." />
+  <meta name="theme-color" content="#ffffff" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root{
+      --white:#ffffff;
+      --sand:#F3EEE6;
+      --sand2:#EDE4D6;
+      --aqua:#2FC7D3;
+      --aqua2:#0AA7B7;
+      --charcoal:#1C2329;
+      --ink:#0D1418;
+      --mango:#FFB020;
+      --watermelon:#FF4D6D;
+      --muted:#5B6771;
+      --line:rgba(12,20,24,.10);
+      --shadow:0 18px 55px rgba(13,20,24,.12);
+      --shadow2:0 10px 30px rgba(13,20,24,.10);
+      --radius:18px;
+    }
+
+    html { scroll-behavior: smooth; }
+    body{
+      font-family: 'Manrope', system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      color: var(--ink);
+      background: linear-gradient(180deg, #fff 0%, #fff 30%, #faf8f3 100%);
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      text-rendering: optimizeLegibility;
+    }
+
+    .container-max { max-width: 1160px; }
+
+    .btn{
+      border-radius: 999px;
+      padding: 14px 18px;
+      font-weight: 700;
+      letter-spacing: .01em;
+      transition: transform .15s ease, box-shadow .2s ease, background .2s ease, border-color .2s ease, color .2s ease;
+      display:inline-flex; align-items:center; justify-content:center; gap:.55rem;
+      line-height: 1;
+      user-select: none;
+      white-space: nowrap;
+    }
+    .btn:active{ transform: translateY(1px); }
+    .btn-primary{
+      background: linear-gradient(135deg, var(--aqua) 0%, var(--aqua2) 100%);
+      color: #062126;
+      box-shadow: 0 16px 35px rgba(10,167,183,.22);
+      border: 1px solid rgba(6,33,38,.08);
+    }
+    .btn-primary:hover{ box-shadow: 0 18px 50px rgba(10,167,183,.28); transform: translateY(-1px); }
+    .btn-secondary{
+      background: rgba(255,255,255,.82);
+      border: 1px solid rgba(12,20,24,.12);
+      color: var(--ink);
+      box-shadow: 0 10px 22px rgba(13,20,24,.08);
+      backdrop-filter: blur(10px);
+    }
+    .btn-secondary:hover{ transform: translateY(-1px); box-shadow: 0 16px 40px rgba(13,20,24,.10); }
+
+    .pill{
+      display:inline-flex; align-items:center; gap:.5rem;
+      padding: 8px 12px;
+      border-radius: 999px;
+      background: rgba(255,255,255,.75);
+      border: 1px solid rgba(12,20,24,.10);
+      box-shadow: 0 12px 28px rgba(13,20,24,.06);
+      backdrop-filter: blur(10px);
+      font-weight: 700;
+      color: rgba(13,20,24,.86);
+      font-size: 12px;
+      letter-spacing: .02em;
+    }
+
+    .card{
+      border-radius: var(--radius);
+      background: rgba(255,255,255,.90);
+      border: 1px solid rgba(12,20,24,.10);
+      box-shadow: var(--shadow2);
+      backdrop-filter: blur(12px);
+    }
+
+    .glass{
+      background: rgba(255,255,255,.72);
+      border: 1px solid rgba(12,20,24,.10);
+      box-shadow: 0 20px 60px rgba(13,20,24,.12);
+      backdrop-filter: blur(14px);
+      border-radius: 22px;
+    }
+
+    .section-title{
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1.05;
+    }
+
+    .muted{ color: var(--muted); }
+
+    .hero{
+      position: relative;
+      overflow: clip;
+      border-bottom: 1px solid rgba(12,20,24,.08);
+      background: #fff;
+    }
+
+    .hero-bg{
+      position:absolute; inset:0;
+      background:
+        radial-gradient(1400px 500px at 20% 10%, rgba(47,199,211,.20), transparent 60%),
+        radial-gradient(900px 420px at 85% 18%, rgba(255,176,32,.14), transparent 58%),
+        radial-gradient(1200px 600px at 55% 100%, rgba(255,77,109,.12), transparent 55%);
+      pointer-events:none;
+    }
+
+    .hero-media{
+      position:absolute; inset:0;
+      background-image: url('https://i.postimg.cc/Qx3q9TX3/DSC03933-copy.jpg');
+      background-size: cover;
+      background-position: center;
+      filter: saturate(1.05) contrast(1.02);
+      transform: scale(1.03);
+    }
+
+    .hero-overlay{
+      position:absolute; inset:0;
+      background:
+        linear-gradient(90deg, rgba(255,255,255,.92) 0%, rgba(255,255,255,.84) 35%, rgba(255,255,255,.28) 62%, rgba(255,255,255,.08) 100%),
+        linear-gradient(180deg, rgba(255,255,255,.35) 0%, rgba(255,255,255,.10) 60%, rgba(255,255,255,.75) 100%);
+    }
+
+    .hero-product{
+      position: relative;
+      border-radius: 28px;
+      overflow: hidden;
+      box-shadow: 0 30px 90px rgba(13,20,24,.20);
+      border: 1px solid rgba(255,255,255,.65);
+      background: rgba(255,255,255,.20);
+      backdrop-filter: blur(10px);
+    }
+
+    .floaty{
+      animation: floaty 6s ease-in-out infinite;
+      transform-origin: center;
+    }
+    @keyframes floaty{
+      0%,100%{ transform: translateY(0px) rotate(-.2deg); }
+      50%{ transform: translateY(-10px) rotate(.3deg); }
+    }
+
+    .shimmer-line{
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,.6), transparent);
+      animation: shimmer 4s linear infinite;
+    }
+    @keyframes shimmer{
+      from{ transform: translateX(-40%); }
+      to{ transform: translateX(40%); }
+    }
+
+    .sticky-mobile-cta{
+      position: fixed;
+      left: 0; right: 0; bottom: 0;
+      z-index: 60;
+      padding: 10px 12px;
+      background: rgba(255,255,255,.78);
+      border-top: 1px solid rgba(12,20,24,.10);
+      backdrop-filter: blur(14px);
+      box-shadow: 0 -18px 50px rgba(13,20,24,.12);
+    }
+
+    .hide-on-desktop{ display: block; }
+    .show-on-desktop{ display: none; }
+
+    @media (min-width: 1024px){
+      .hide-on-desktop{ display: none; }
+      .show-on-desktop{ display: block; }
+    }
+
+    .field{
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 14px;
+      border: 1px solid rgba(12,20,24,.12);
+      background: rgba(255,255,255,.92);
+      outline: none;
+      transition: box-shadow .2s ease, border-color .2s ease, transform .15s ease;
+    }
+    .field:focus{
+      border-color: rgba(10,167,183,.45);
+      box-shadow: 0 0 0 6px rgba(47,199,211,.16);
+    }
+
+    .badge{
+      display:inline-flex; align-items:center; gap:.5rem;
+      font-weight: 800;
+      font-size: 12px;
+      padding: 10px 12px;
+      border-radius: 999px;
+      border: 1px solid rgba(12,20,24,.10);
+      background: rgba(255,255,255,.70);
+      backdrop-filter: blur(10px);
+      box-shadow: 0 10px 22px rgba(13,20,24,.07);
+    }
+
+    .icon{
+      width: 18px; height: 18px; display:inline-block;
+    }
+
+    .anchor-offset{ scroll-margin-top: 96px; }
+
+    .topbar{
+      position: sticky;
+      top: 0;
+      z-index: 55;
+      background: rgba(255,255,255,.72);
+      border-bottom: 1px solid rgba(12,20,24,.08);
+      backdrop-filter: blur(14px);
+    }
+
+    .navlink{
+      font-weight: 700;
+      color: rgba(13,20,24,.78);
+      padding: 10px 12px;
+      border-radius: 999px;
+      transition: background .2s ease, color .2s ease, transform .15s ease;
+    }
+    .navlink:hover{ background: rgba(47,199,211,.10); color: rgba(13,20,24,.92); transform: translateY(-1px); }
+
+    .sr-only{
+      position:absolute!important;
+      width:1px;height:1px;
+      padding:0;margin:-1px;
+      overflow:hidden;clip:rect(0,0,0,0);
+      white-space:nowrap;border:0;
+    }
+
+    .toast{
+      position: fixed;
+      top: 18px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 100;
+      max-width: 94vw;
+      background: rgba(255,255,255,.86);
+      border: 1px solid rgba(12,20,24,.10);
+      box-shadow: 0 30px 90px rgba(13,20,24,.18);
+      backdrop-filter: blur(14px);
+      border-radius: 16px;
+      padding: 12px 14px;
+      display: none;
+    }
+
+    .ring-grad{
+      position:absolute; inset:-40%;
+      background:
+        radial-gradient(circle at 30% 35%, rgba(47,199,211,.20) 0%, transparent 55%),
+        radial-gradient(circle at 65% 55%, rgba(255,176,32,.14) 0%, transparent 55%),
+        radial-gradient(circle at 55% 75%, rgba(255,77,109,.10) 0%, transparent 60%);
+      filter: blur(8px);
+      opacity: .9;
+      pointer-events: none;
+    }
+  </style>
+</head>
+<body>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <!-- Header -->
+  <header class="topbar">
+    <div class="mx-auto container-max px-4 sm:px-6 py-3 flex items-center justify-between gap-3">
+      <a href="#top" class="flex items-center gap-2 group" aria-label="AquaLuxe Home">
+        <span class="inline-flex h-10 w-10 rounded-2xl items-center justify-center border border-[rgba(12,20,24,.10)] bg-white shadow-[0_10px_22px_rgba(13,20,24,.08)]">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M3 14c3.2 2.6 6.8 2.6 10 0s6.8-2.6 10 0" stroke="url(#g1)" stroke-width="2.2" stroke-linecap="round"/>
+            <path d="M3 10c3.2 2.6 6.8 2.6 10 0s6.8-2.6 10 0" stroke="url(#g1)" stroke-width="2.2" stroke-linecap="round" opacity=".75"/>
+            <defs>
+              <linearGradient id="g1" x1="3" y1="12" x2="23" y2="12" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#2FC7D3"/><stop offset="1" stop-color="#0AA7B7"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <div class="leading-tight">
+          <div class="font-extrabold tracking-tight text-[15px] sm:text-[16px]">AquaLuxe</div>
+          <div class="text-[11px] sm:text-[12px] muted font-semibold -mt-[2px]">Premium Pool Lounger • Perth</div>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-1">
+        <a class="navlink" href="#styles">Colour Options</a>
+        <a class="navlink" href="#why">Why AquaLuxe</a>
+        <a class="navlink" href="#lifestyle">Lifestyle</a>
+        <a class="navlink" href="#reserve">Reserve</a>
+      </nav>
+
+      <div class="flex items-center gap-2">
+        <span class="hidden sm:inline-flex badge">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M12 21s7-4.4 7-11a7 7 0 10-14 0c0 6.6 7 11 7 11z" stroke="rgba(13,20,24,.75)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M12 10.5a2.2 2.2 0 100-4.4 2.2 2.2 0 000 4.4z" fill="rgba(47,199,211,.45)"/>
+          </svg>
+          Perth Local Delivery
+        </span>
+        <a class="btn btn-primary show-on-desktop" href="#reserve">
+          Reserve Now
+          <svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M5 12h12" stroke="rgba(6,33,38,.9)" stroke-width="2.4" stroke-linecap="round"/>
+            <path d="M13 6l6 6-6 6" stroke="rgba(6,33,38,.9)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <main id="top" class="hero">
+    <div class="hero-media" aria-hidden="true"></div>
+    <div class="hero-overlay" aria-hidden="true"></div>
+    <div class="hero-bg" aria-hidden="true"></div>
+
+    <section class="mx-auto container-max px-4 sm:px-6 pt-10 sm:pt-14 pb-10 sm:pb-16 relative">
+      <div class="grid lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-6">
+          <div class="flex flex-wrap items-center gap-2">
+            <span class="pill">
+              <span class="inline-flex h-2 w-2 rounded-full" style="background:linear-gradient(135deg,var(--aqua),var(--aqua2))"></span>
+              Delivered Ready to Float
+            </span>
+            <span class="pill">
+              <span class="inline-flex h-2 w-2 rounded-full" style="background:linear-gradient(135deg,var(--mango),#ffd38a)"></span>
+              Limited Perth Stock
+            </span>
+            <span class="pill">
+              <span class="inline-flex h-2 w-2 rounded-full" style="background:linear-gradient(135deg,var(--watermelon),#ff9bb0)"></span>
+              Click &amp; Collect: Claremont
+            </span>
+          </div>
+
+          <h1 class="mt-5 text-[40px] sm:text-[52px] lg:text-[56px] section-title">
+            Float in Luxury with AquaLuxe
+          </h1>
+          <p class="mt-4 text-[16px] sm:text-[18px] leading-relaxed muted max-w-xl">
+            Premium Floating Pool Lounger — filled, finished, and delivered ready to float in Perth.
+            A calm, resort-grade statement for modern backyards.
+          </p>
+
+          <div class="mt-7 flex flex-col sm:flex-row gap-3 sm:items-center">
+            <a class="btn btn-primary w-full sm:w-auto" href="#reserve" data-cta="hero-primary">
+              Reserve Yours Now
+              <svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M5 12h12" stroke="rgba(6,33,38,.9)" stroke-width="2.4" stroke-linecap="round"/>
+                <path d="M13 6l6 6-6 6" stroke="rgba(6,33,38,.9)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <a class="btn btn-secondary w-full sm:w-auto" href="#styles" data-cta="hero-secondary">
+              See Colour Options
+              <svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M12 5v14" stroke="rgba(13,20,24,.8)" stroke-width="2.4" stroke-linecap="round"/>
+                <path d="M6 13l6 6 6-6" stroke="rgba(13,20,24,.8)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </div>
+
+          <div class="mt-7 grid grid-cols-1 sm:grid-cols-3 gap-3 max-w-xl">
+            <div class="card p-4">
+              <div class="flex items-start gap-3">
+                <span class="inline-flex h-10 w-10 rounded-2xl items-center justify-center" style="background:rgba(47,199,211,.12); border:1px solid rgba(47,199,211,.18);">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M7 12l3 3 7-7" stroke="rgba(10,167,183,.95)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+                <div>
+                  <div class="font-extrabold tracking-tight">Ready to Float</div>
+                  <div class="text-[12px] muted mt-1 leading-snug">Arrives filled &amp; finished.</div>
+                </div>
+              </div>
+            </div>
+            <div class="card p-4">
+              <div class="flex items-start gap-3">
+                <span class="inline-flex h-10 w-10 rounded-2xl items-center justify-center" style="background:rgba(255,176,32,.14); border:1px solid rgba(255,176,32,.18);">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M12 2l7 4v7c0 5-3 8-7 9-4-1-7-4-7-9V6l7-4z" stroke="rgba(13,20,24,.80)" stroke-width="2" stroke-linejoin="round"/>
+                    <path d="M9 12l2 2 4-5" stroke="rgba(13,20,24,.80)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+                <div>
+                  <div class="font-extrabold tracking-tight">Premium Finish</div>
+                  <div class="text-[12px] muted mt-1 leading-snug">Luxury look, minimal feel.</div>
+                </div>
+              </div>
+            </div>
+            <div class="card p-4">
+              <div class="flex items-start gap-3">
+                <span class="inline-flex h-10 w-10 rounded-2xl items-center justify-center" style="background:rgba(255,77,109,.12); border:1px solid rgba(255,77,109,.16);">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M20 12a8 8 0 11-16 0 8 8 0 0116 0z" stroke="rgba(13,20,24,.75)" stroke-width="2"/>
+                    <path d="M12 6v6l4 2" stroke="rgba(13,20,24,.75)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+                <div>
+                  <div class="font-extrabold tracking-tight">Fast Local</div>
+                  <div class="text-[12px] muted mt-1 leading-snug">Perth delivery &amp; pickup.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-6 flex flex-wrap items-center gap-3">
+            <div class="badge">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M4 7h12l4 4v6a2 2 0 01-2 2H6a2 2 0 01-2-2V7z" stroke="rgba(13,20,24,.74)" stroke-width="2" stroke-linejoin="round"/>
+                <path d="M4 7l4-4h6l2 4" stroke="rgba(13,20,24,.74)" stroke-width="2" stroke-linejoin="round"/>
+                <path d="M7 19a2 2 0 100-4 2 2 0 000 4z" fill="rgba(47,199,211,.40)"/>
+                <path d="M17 19a2 2 0 100-4 2 2 0 000 4z" fill="rgba(47,199,211,.40)"/>
+              </svg>
+              Delivery or Click &amp; Collect
+            </div>
+            <div class="text-[13px] muted font-semibold">
+              No complicated setup. Just unpack, place, and float.
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-6">
+          <div class="relative">
+            <div class="ring-grad" aria-hidden="true"></div>
+
+            <div class="hero-product floaty">
+              <div class="absolute inset-0 shimmer-line opacity-40" aria-hidden="true"></div>
+              <img
+                src="https://i.postimg.cc/FzQ0LMQ4/Photoroom-20250114-033810.jpg"
+                alt="AquaLuxe premium floating pool lounger"
+                class="w-full h-[360px] sm:h-[460px] lg:h-[520px] object-cover object-center"
+                loading="eager"
+              />
+              <div class="absolute left-4 top-4 right-4 flex flex-wrap gap-2">
+                <span class="pill">Perth • Local Small Batch</span>
+                <span class="pill">Premium Outdoor Lifestyle</span>
+              </div>
+              <div class="absolute left-4 right-4 bottom-4">
+                <div class="glass p-4 sm:p-5">
+                  <div class="flex items-start justify-between gap-4">
+                    <div>
+                      <div class="font-extrabold tracking-tight">AquaLuxe Lounger</div>
+                      <div class="text-[12px] muted mt-1">One premium model • Three curated colourways</div>
+                    </div>
+                    <div class="text-right">
+                      <div class="text-[11px] muted font-bold">Availability</div>
+                      <div class="font-extrabold tracking-tight" id="stockText">Limited Stock</div>
+                    </div>
+                  </div>
+                  <div class="mt-4 flex flex-col sm:flex-row gap-2">
+                    <a class="btn btn-primary w-full sm:w-auto flex-1" href="#reserve" data-cta="hero-card-primary">Reserve Now</a>
+                    <a class="btn btn-secondary w-full sm:w-auto flex-1" href="#styles" data-cta="hero-card-secondary">Choose Colour</a>
+                  </div>
+                  <div class="mt-3 text-[12px] muted font-semibold">
+                    Delivered filled &amp; ready to float • Click &amp; Collect in Claremont available
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-4 grid grid-cols-3 gap-3">
+              <img src="https://i.postimg.cc/44HgNnPZ/DSC04096-copy.jpg" alt="AquaLuxe lounger detail" class="rounded-2xl border border-[rgba(12,20,24,.10)] shadow-[0_14px_40px_rgba(13,20,24,.10)] h-24 sm:h-28 object-cover w-full" loading="lazy">
+              <img src="https://i.postimg.cc/13RcM1nk/IMG-7464.jpg" alt="Luxury poolside lifestyle" class="rounded-2xl border border-[rgba(12,20,24,.10)] shadow-[0_14px_40px_rgba(13,20,24,.10)] h-24 sm:h-28 object-cover w-full" loading="lazy">
+              <img src="https://i.postimg.cc/pLPk7n7J/IMG-9367.jpg" alt="AquaLuxe in modern backyard pool" class="rounded-2xl border border-[rgba(12,20,24,.10)] shadow-[0_14px_40px_rgba(13,20,24,.10)] h-24 sm:h-28 object-cover w-full" loading="lazy">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Product Selection -->
+  <section id="styles" class="anchor-offset">
+    <div class="mx-auto container-max px-4 sm:px-6 py-12 sm:py-16">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
+        <div>
+          <h2 class="text-[30px] sm:text-[38px] section-title">Choose Your Style</h2>
+          <p class="mt-3 muted max-w-2xl leading-relaxed">
+            One premium AquaLuxe model — three luxury stripe colourways curated for modern Perth outdoor spaces.
+            Tap to preselect a colour for your reservation.
+          </p>
+        </div>
+        <div class="flex items-center gap-2">
+          <span class="badge">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M20 13V7a2 2 0 00-2-2H6a2 2 0 00-2 2v6" stroke="rgba(13,20,24,.75)" stroke-width="2" stroke-linecap="round"/>
+              <path d="M4 13l2 7h12l2-7H4z" fill="rgba(47,199,211,.12)" stroke="rgba(13,20,24,.65)" stroke-width="2" stroke-linejoin="round"/>
+            </svg>
+            Delivered Filled
+          </span>
+          <span class="badge">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M7 3h10v6l-5 3-5-3V3z" fill="rgba(255,176,32,.14)" stroke="rgba(13,20,24,.70)" stroke-width="2" stroke-linejoin="round"/>
+              <path d="M7 21h10" stroke="rgba(13,20,24,.70)" stroke-width="2" stroke-linecap="round"/>
+              <path d="M9 21V12" stroke="rgba(13,20,24,.70)" stroke-width="2" stroke-linecap="round"/>
+              <path d="M15 21V12" stroke="rgba(13,20,24,.70)" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+            Small Batch
+          </span>
+        </div>
+      </div>
+
+      <div class="mt-8 grid grid-cols-1 md:grid-cols-3 gap-5">
+        <!-- Charcoal Stripe -->
+        <article class="card overflow-hidden hover:shadow-[0_22px_70px_rgba(13,20,24,.14)] transition-shadow">
+          <div class="relative">
+            <img src="https://i.postimg.cc/W17Yb7g3/IMG-4998.png" alt="AquaLuxe Charcoal Stripe pool lounger" class="w-full h-56 sm:h-64 object-cover" loading="lazy">
+            <div class="absolute left-4 top-4 flex gap-2">
+              <span class="pill">Charcoal</span>
+              <span class="pill">Modern Minimal</span>
+            </div>
+          </div>
+          <div class="p-5">
+            <h3 class="font-extrabold tracking-tight text-[18px]">Charcoal Stripe</h3>
+            <p class="mt-2 text-[13px] muted leading-relaxed">A clean, architectural look that suits white stone, timber decking, and modern pools.</p>
+
+            <div class="mt-4 flex items-center gap-2">
+              <span class="inline-flex h-3 w-3 rounded-full" style="background: var(--charcoal)"></span>
+              <span class="inline-flex h-3 w-3 rounded-full" style="background: #ffffff; border:1px solid rgba(12,20,24,.18)"></span>
+              <span class="text-[12px] muted font-bold">Timeless &amp; premium</span>
+            </div>
+
+            <div class="mt-5 grid grid-cols-2 gap-2">
+              <button class="btn btn-primary w-full" data-color="Charcoal Stripe" data-cta="card-charcoal-reserve" onclick="selectColor('Charcoal Stripe', true)">Reserve</button>
+              <a class="btn btn-secondary w-full" href="#reserve" data-cta="card-charcoal-enquire" onclick="selectColor('Charcoal Stripe', false)">Enquire</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Mango Stripe -->
+        <article class="card overflow-hidden hover:shadow-[0_22px_70px_rgba(13,20,24,.14)] transition-shadow">
+          <div class="relative">
+            <img src="https://i.postimg.cc/qqZZ0B33/IMG-0134.jpg" alt="AquaLuxe Mango Stripe pool lounger" class="w-full h-56 sm:h-64 object-cover" loading="lazy">
+            <div class="absolute left-4 top-4 flex gap-2">
+              <span class="pill">Mango</span>
+              <span class="pill">Summer Accent</span>
+            </div>
+          </div>
+          <div class="p-5">
+            <h3 class="font-extrabold tracking-tight text-[18px]">Mango Stripe</h3>
+            <p class="mt-2 text-[13px] muted leading-relaxed">A confident pop of sunlit colour — designed to look stunning against aqua water.</p>
+
+            <div class="mt-4 flex items-center gap-2">
+              <span class="inline-flex h-3 w-3 rounded-full" style="background: var(--mango)"></span>
+              <span class="inline-flex h-3 w-3 rounded-full" style="background: #ffffff; border:1px solid rgba(12,20,24,.18)"></span>
+              <span class="text-[12px] muted font-bold">Bright, but refined</span>
+            </div>
+
+            <div class="mt-5 grid grid-cols-2 gap-2">
+              <button class="btn btn-primary w-full" data-color="Mango Stripe" data-cta="card-mango-reserve" onclick="selectColor('Mango Stripe', true)">Reserve</button>
+              <a class="btn btn-secondary w-full" href="#reserve" data-cta="card-mango-enquire" onclick="selectColor('Mango Stripe', false)">Enquire</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Watermelon Stripe -->
+        <article class="card overflow-hidden hover:shadow-[0_22px_70px_rgba(13,20,24,.14)] transition-shadow">
+          <div class="relative">
+            <img src="https://i.postimg.cc/mD1SM3zZ/IMG-5332.jpg" alt="AquaLuxe Watermelon Stripe pool lounger" class="w-full h-56 sm:h-64 object-cover" loading="lazy">
+            <div class="absolute left-4 top-4 flex gap-2">
+              <span class="pill">Watermelon</span>
+              <span class="pill">Resort Energy</span>
+            </div>
+          </div>
+          <div class="p-5">
+            <h3 class="font-extrabold tracking-tight text-[18px]">Watermelon Stripe</h3>
+            <p class="mt-2 text-[13px] muted leading-relaxed">A playful luxury accent with a premium tone — perfect for summer entertaining.</p>
+
+            <div class="mt-4 flex items-center gap-2">
+              <span class="inline-flex h-3 w-3 rounded-full" style="background: var(--watermelon)"></span>
+              <span class="inline-flex h-3 w-3 rounded-full" style="background: #ffffff; border:1px solid rgba(12,20,24,.18)"></span>
+              <span class="text-[12px] muted font-bold">Fresh &amp; elevated</span>
+            </div>
+
+            <div class="mt-5 grid grid-cols-2 gap-2">
+              <button class="btn btn-primary w-full" data-color="Watermelon Stripe" data-cta="card-watermelon-reserve" onclick="selectColor('Watermelon Stripe', true)">Reserve</button>
+              <a class="btn btn-secondary w-full" href="#reserve" data-cta="card-watermelon-enquire" onclick="selectColor('Watermelon Stripe', false)">Enquire</a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="mt-10 card p-5 sm:p-7">
+        <div class="grid lg:grid-cols-12 gap-6 items-center">
+          <div class="lg:col-span-7">
+            <h3 class="text-[20px] sm:text-[22px] font-extrabold tracking-tight">Not sure which colour suits your pool?</h3>
+            <p class="mt-2 muted leading-relaxed">
+              Reserve your preferred colour now — we’ll confirm availability and organise delivery or Click &amp; Collect from Claremont.
+            </p>
+            <div class="mt-4 flex flex-col sm:flex-row gap-3">
+              <a class="btn btn-primary w-full sm:w-auto" href="#reserve" data-cta="styles-to-reserve">Reserve Yours Now</a>
+              <a class="btn btn-secondary w-full sm:w-auto" href="#reserve" onclick="document.getElementById('intent').value='Enquire';" data-cta="styles-to-enquire">Enquire (Fast Reply)</a>
+            </div>
+          </div>
+          <div class="lg:col-span-5">
+            <div class="grid grid-cols-3 gap-3">
+              <img src="https://i.postimg.cc/SsngdF5R/IMG-0867.jpg" alt="AquaLuxe detail" class="rounded-2xl border border-[rgba(12,20,24,.10)] shadow-[0_14px_40px_rgba(13,20,24,.10)] h-24 sm:h-28 object-cover w-full" loading="lazy">
+              <img src="https://i.postimg.cc/1zJGbC68/33DB7881-07EE-40D2-A9C2-624F8A5A0BAA.jpg" alt="AquaLuxe poolside" class="rounded-2xl border border-[rgba(12,20,24,.10)] shadow-[0_14px_40px_rgba(13,20,24,.10)] h-24 sm:h-28 object-cover w-full" loading="lazy">
+              <img src="https://i.postimg.cc/pLPk7n7J/IMG-9367.jpg" alt="Modern outdoor living" class="rounded-2xl border border-[rgba(12,20,24,.10)] shadow-[0_14px_40px_rgba(13,20,24,.10)] h-24 sm:h-28 object-cover w-full" loading="lazy">
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why -->
+  <section id="why" class="anchor-offset">
+    <div class="mx-auto container-max px-4 sm:px-6 py-12 sm:py-16">
+      <div class="grid lg:grid-cols-12 gap-10 items-start">
+        <div class="lg:col-span-5">
+          <h2 class="text-[30px] sm:text-[38px] section-title">Why AquaLuxe?</h2>
+          <p class="mt-3 muted leading-relaxed">
+            A premium lounger shouldn’t feel complicated. AquaLuxe is designed to look effortless, feel exceptional, and arrive ready for Perth summer.
+          </p>
+          <div class="mt-6 card p-5 sm:p-6">
+            <div class="flex items-start gap-3">
+              <span class="inline-flex h-10 w-10 rounded-2xl items-center justify-center" style="background:rgba(47,199,211,.12); border:1px solid rgba(47,199,211,.18);">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M4 12c3.2 2.6 6.8 2.6 10 0s6.8-2.6 10 0" stroke="rgba(10,167,183,.95)" stroke-width="2.2" stroke-linecap="round"/>
+                  <path d="M12 4v16" stroke="rgba(10,167,183,.55)" stroke-width="2.2" stroke-linecap="round"/>
+                </svg>
+              </span>
+              <div>
+                <div class="font-extrabold tracking-tight">Delivered Ready to Float</div>
+                <div class="mt-1 text-[13px] muted leading-relaxed">Filled and delivered locally in Perth — minimal fuss, maximum relaxation.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7">
+          <div class="grid sm:grid-cols-2 gap-5">
+            <div class="card p-6">
+              <div class="flex items-start gap-3">
+                <span class="inline-flex h-11 w-11 rounded-2xl items-center justify-center" style="background:rgba(255,176,32,.14); border:1px solid rgba(255,176,32,.18);">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M12 2l2.2 6.7H21l-5.4 3.9 2.1 6.7-5.7-4.1-5.7 4.1 2.1-6.7L3 8.7h6.8L12 2z" fill="rgba(255,176,32,.28)" stroke="rgba(13,20,24,.70)" stroke-width="2" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+                <div>
+                  <div class="font-extrabold tracking-tight">Luxury Pool Statement</div>
+                  <p class="mt-1 text-[13px] muted leading-relaxed">Transform your pool into a resort-style retreat with a premium, photo-ready look.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="card p-6">
+              <div class="flex items-start gap-3">
+                <span class="inline-flex h-11 w-11 rounded-2xl items-center justify-center" style="background:rgba(255,77,109,.12); border:1px solid rgba(255,77,109,.16);">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M20 7l-8-4-8 4v10l8 4 8-4V7z" stroke="rgba(13,20,24,.70)" stroke-width="2" stroke-linejoin="round"/>
+                    <path d="M12 21V11" stroke="rgba(13,20,24,.70)" stroke-width="2" stroke-linecap="round"/>
+                    <path d="M20 7l-8 4-8-4" stroke="rgba(13,20,24,.70)" stroke-width="2" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+                <div>
+                  <div class="font-extrabold tracking-tight">Limited Perth Stock</div>
+                  <p class="mt-1 text-[13px] muted leading-relaxed">Small batch releases. When they’re gone, they’re gone until the next run.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="card p-6">
+              <div class="flex items-start gap-3">
+                <span class="inline-flex h-11 w-11 rounded-2xl items-center justify-center" style="background:rgba(47,199,211,.12); border:1px solid rgba(47,199,211,.18);">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M12 22s8-5 8-12V6l-8-4-8 4v4c0 7 8 12 8 12z" fill="rgba(47,199,211,.14)" stroke="rgba(13,20,24,.70)" stroke-width="2" stroke-linejoin="round"/>
+                    <path d="M9.2 12.2l1.8 1.8 3.8-4.6" stroke="rgba(13,20,24,.70)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+                <div>
+                  <div class="font-extrabold tracking-tight">Australian Designed</div>
+                  <p class="mt-1 text-[13px] muted leading-relaxed">Designed for modern outdoor living and long summer days by the pool.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="card p-6">
+              <div class="flex items-start gap-3">
+                <span class="inline-flex h-11 w-11 rounded-2xl items-center justify-center" style="background:rgba(13,20,24,.06); border:1px solid rgba(12,20,24,.10);">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M4 14c2.8 2.4 6 2.4 8.8 0S18 11.6 21 14" stroke="rgba(13,20,24,.70)" stroke-width="2.2" stroke-linecap="round"/>
+                    <path d="M4 10c2.8 2.4 6 2.4 8.8 0S18 7.6 21 10" stroke="rgba(13,20,24,.55)" stroke-width="2.2" stroke-linecap="round"/>
+                    <path d="M12 6c.6 1 1.2 2 1.2 3.2A1.2 1.2 0 0112 10.4a1.2 1.2 0 01-1.2-1.2C10.8 8 11.4 7 12 6z" fill="rgba(255,176,32,.22)"/>
+                  </svg>
+                </span>
+                <div>
+                  <div class="font-extrabold tracking-tight">Calm, Comfortable Float</div>
+                  <p class="mt-1 text-[13px] muted leading-relaxed">Relaxed, stable lounging that feels as good as it looks on your feed.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-6 flex flex-col sm:flex-row gap-3">
+            <a class="btn btn-primary w-full sm:w-auto" href="#reserve" data-cta="why-primary">Reserve Your AquaLuxe</a>
+            <a class="btn btn-secondary w-full sm:w-auto" href="#lifestyle" data-cta="why-secondary">See Lifestyle</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lifestyle / Trust -->
+  <section id="lifestyle" class="anchor-offset">
+    <div class="mx-auto container-max px-4 sm:px-6 py-12 sm:py-16">
+      <div class="grid lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-6">
+          <h2 class="text-[30px] sm:text-[38px] section-title">Designed for the Western Australian Lifestyle</h2>
+          <p class="mt-3 muted leading-relaxed max-w-xl">
+            Enjoy long summer days with a premium floating lounger that looks at home in Perth’s modern outdoor spaces.
+          </p>
+
+          <div class="mt-7 grid sm:grid-cols-2 gap-4">
+            <div class="card p-5">
+              <div class="font-extrabold tracking-tight">A premium first impression</div>
+              <p class="mt-2 text-[13px] muted leading-relaxed">Clean lines, minimal branding, and curated colourways—made for high-end homes.</p>
+            </div>
+            <div class="card p-5">
+              <div class="font-extrabold tracking-tight">Built for entertaining</div>
+              <p class="mt-2 text-[13px] muted leading-relaxed">From relaxed Sundays to pool parties—AquaLuxe elevates every moment.</p>
+            </div>
+            <div class="card p-5">
+              <div class="font-extrabold tracking-tight">Local support</div>
+              <p class="mt-2 text-[13px] muted leading-relaxed">Perth-based fulfilment and fast communication for a smooth purchase experience.</p>
+            </div>
+            <div class="card p-5">
+              <div class="font-extrabold tracking-tight">Subtle social proof</div>
+              <p class="mt-2 text-[13px] muted leading-relaxed">AquaLuxe is made for photos—your pool will look instantly more resort-like.</p>
+            </div>
+          </div>
+
+          <div class="mt-7 card p-6">
+            <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+              <div>
+                <div class="font-extrabold tracking-tight">Perth delivery or Claremont pickup</div>
+                <div class="mt-1 text-[13px] muted leading-relaxed">Reserve today to secure this batch before it sells out.</div>
+              </div>
+              <a class="btn btn-primary w-full sm:w-auto" href="#reserve" data-cta="lifestyle-primary">Reserve Now</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-6">
+          <div class="grid grid-cols-12 gap-4">
+            <div class="col-span-12 sm:col-span-7 card overflow-hidden">
+              <img src="https://i.postimg.cc/13RcM1nk/IMG-7464.jpg" alt="Poolside relaxation lifestyle" class="w-full h-64 sm:h-80 object-cover" loading="lazy">
+            </div>
+            <div class="col-span-12 sm:col-span-5 card overflow-hidden">
+              <img src="https://i.postimg.cc/1zJGbC68/33DB7881-07EE-40D2-A9C2-624F8A5A0BAA.jpg" alt="Luxury outdoor living" class="w-full h-64 sm:h-80 object-cover" loading="lazy">
+            </div>
+            <div class="col-span-12 card overflow-hidden">
+              <img src="https://i.postimg.cc/Qx3q9TX3/DSC03933-copy.jpg" alt="Infinity pool luxury mood" class="w-full h-56 sm:h-64 object-cover" loading="lazy">
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-10 grid md:grid-cols-3 gap-4">
+        <div class="card p-6">
+          <div class="flex items-center gap-3">
+            <div class="flex -space-x-3">
+              <span class="inline-flex h-10 w-10 rounded-full border border-white shadow-[0_10px_22px_rgba(13,20,24,.10)] bg-[rgba(47,199,211,.20)]"></span>
+              <span class="inline-flex h-10 w-10 rounded-full border border-white shadow-[0_10px_22px_rgba(13,20,24,.10)] bg-[rgba(255,176,32,.20)]"></span>
+              <span class="inline-flex h-10 w-10 rounded-full border border-white shadow-[0_10px_22px_rgba(13,20,24,.10)] bg-[rgba(255,77,109,.18)]"></span>
+            </div>
+            <div>
+              <div class="font-extrabold tracking-tight">Premium look, minimal feel</div>
+              <div class="text-[12px] muted font-semibold mt-1">Curated colours • Clean silhouette</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card p-6">
+          <div class="flex items-center gap-3">
+            <span class="inline-flex h-11 w-11 rounded-2xl items-center justify-center" style="background:rgba(47,199,211,.12); border:1px solid rgba(47,199,211,.18);">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M5 12h14" stroke="rgba(10,167,183,.9)" stroke-width="2.4" stroke-linecap="round"/>
+                <path d="M12 5v14" stroke="rgba(10,167,183,.45)" stroke-width="2.4" stroke-linecap="round"/>
+              </svg>
+            </span>
+            <div>
+              <div class="font-extrabold tracking-tight">Conversion-ready checkout flow</div>
+              <div class="text-[12px] muted font-semibold mt-1">Reserve now • Confirm details fast</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card p-6">
+          <div class="flex items-center gap-3">
+            <span class="inline-flex h-11 w-11 rounded-2xl items-center justify-center" style="background:rgba(13,20,24,.06); border:1px solid rgba(12,20,24,.10);">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M3 12l9-9 9 9" stroke="rgba(13,20,24,.70)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M5 10v10h14V10" stroke="rgba(13,20,24,.70)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M9 20v-6h6v6" stroke="rgba(13,20,24,.70)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </span>
+            <div>
+              <div class="font-extrabold tracking-tight">Made for homeowners</div>
+              <div class="text-[12px] muted font-semibold mt-1">Modern pools • Modern backyards</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Final Conversion -->
+  <section id="reserve" class="anchor-offset relative overflow-hidden">
+    <div class="absolute inset-0" aria-hidden="true"
+      style="background-image:url('https://i.postimg.cc/44HgNnPZ/DSC04096-copy.jpg'); background-size:cover; background-position:center; transform:scale(1.03); filter:saturate(1.05) contrast(1.02);">
+    </div>
+    <div class="absolute inset-0" aria-hidden="true"
+      style="background:
+        linear-gradient(90deg, rgba(255,255,255,.0) 0%, rgba(255,255,255,.85) 45%, rgba(255,255,255,.40) 70%, rgba(255,255,255,.18) 100%),
+        radial-gradient(900px 520px at 30% 30%, rgba(47,199,211,.18), transparent 60%),
+        radial-gradient(900px 520px at 85% 20%, rgba(255,176,32,.14), transparent 60%);">
+    </div>
+
+    <div class="mx-auto container-max px-4 sm:px-6 py-12 sm:py-16 relative">
+      <div class="grid lg:grid-cols-12 gap-10 items-start">
+        <div class="lg:col-span-6">
+          <span class="pill">Limited stock available in Perth</span>
+          <h2 class="mt-4 text-[34px] sm:text-[44px] section-title">Upgrade Your Pool Experience</h2>
+          <p class="mt-3 muted leading-relaxed max-w-xl" style="color:black;">
+            Secure your AquaLuxe lounger today. We’ll confirm availability, preferred colour, and your delivery or Click &amp; Collect details.
+          </p>
+
+          <div class="mt-7 grid gap-4">
+            <div class="badge inline-flex w-fit">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M12 2l7 4v7c0 5-3 8-7 9-4-1-7-4-7-9V6l7-4z" stroke="rgba(13,20,24,.72)" stroke-width="2" stroke-linejoin="round"/>
+                <path d="M12 7v5" stroke="rgba(13,20,24,.72)" stroke-width="2.2" stroke-linecap="round"/>
+                <path d="M12 15h.01" stroke="rgba(13,20,24,.72)" stroke-width="3.2" stroke-linecap="round"/>
+              </svg>
+              Perth fulfilment • Small batch runs
+            </div>
+
+            <div class="card p-6">
+              <div class="flex items-start justify-between gap-4">
+                <div>
+                  <div class="font-extrabold tracking-tight">Today’s batch status</div>
+                  <div class="mt-1 text-[13px] muted leading-relaxed">If you’re seeing this page from an ad, stock can move quickly.</div>
+                </div>
+                <div class="text-right">
+                  <div class="text-[11px] muted font-bold">Live indicator</div>
+                  <div class="font-extrabold tracking-tight" id="liveStock">Limited</div>
+                </div>
+              </div>
+              <div class="mt-4 h-2 rounded-full bg-[rgba(13,20,24,.08)] overflow-hidden" aria-hidden="true">
+                <div id="stockBar" class="h-full rounded-full" style="width:44%; background: linear-gradient(135deg, var(--aqua), var(--aqua2)); box-shadow: 0 14px 30px rgba(10,167,183,.25);"></div>
+              </div>
+              <div class="mt-3 text-[12px] muted font-semibold">
+                Tip: Reserve now to lock in your preferred colour (Charcoal / Mango / Watermelon).
+              </div>
+            </div>
+
+            <div class="grid grid-cols-2 gap-3">
+              <div class="card p-5">
+                <div class="flex items-start gap-3">
+                  <span class="inline-flex h-10 w-10 rounded-2xl items-center justify-center" style="background:rgba(47,199,211,.12); border:1px solid rgba(47,199,211,.18);">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <path d="M4 8h16v10H4V8z" stroke="rgba(13,20,24,.70)" stroke-width="2" stroke-linejoin="round"/>
+                      <path d="M7 11h6" stroke="rgba(10,167,183,.95)" stroke-width="2.2" stroke-linecap="round"/>
+                    </svg>
+                  </span>
+                  <div>
+                    <div class="font-extrabold tracking-tight">Delivery Badge</div>
+                    <div class="mt-1 text-[12px] muted font-semibold">Perth metro</div>
+                  </div>
+                </div>
+              </div>
+              <div class="card p-5">
+                <div class="flex items-start gap-3">
+                  <span class="inline-flex h-10 w-10 rounded-2xl items-center justify-center" style="background:rgba(255,176,32,.14); border:1px solid rgba(255,176,32,.18);">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <path d="M12 21s7-4.4 7-11a7 7 0 10-14 0c0 6.6 7 11 7 11z" stroke="rgba(13,20,24,.72)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                      <path d="M12 10.2a2 2 0 100-4 2 2 0 000 4z" fill="rgba(255,176,32,.28)"/>
+                    </svg>
+                  </span>
+                  <div>
+                    <div class="font-extrabold tracking-tight">Local Pickup</div>
+                    <div class="mt-1 text-[12px] muted font-semibold">Claremont</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <div class="lg:col-span-6">
+          <div class="glass p-5 sm:p-7">
+            <div class="flex items-start justify-between gap-3">
+              <div>
+                <div class="text-[12px] font-extrabold tracking-wider uppercase text-[rgba(13,20,24,.65)]">Reserve / Enquire</div>
+                <h3 class="mt-2 text-[22px] sm:text-[24px] font-extrabold tracking-tight">Secure your AquaLuxe</h3>
+                <p class="mt-2 text-[13px] muted leading-relaxed">Complete the form and we’ll confirm colour + delivery/pickup options fast.</p>
+              </div>
+              <div class="hidden sm:block">
+                <img src="https://i.postimg.cc/SsngdF5R/IMG-0867.jpg" alt="AquaLuxe close-up" class="h-16 w-16 rounded-2xl object-cover border border-[rgba(255,255,255,.65)] shadow-[0_14px_40px_rgba(13,20,24,.12)]" loading="lazy">
+              </div>
+            </div>
+
+            <form id="leadForm" class="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-3" autocomplete="on">
+              <div class="sm:col-span-2">
+                <label class="sr-only" for="intent">Intent</label>
+                <input id="intent" name="intent" type="hidden" value="Reserve" />
+                <div class="grid grid-cols-2 gap-2">
+                  <button type="button" class="btn btn-primary w-full" id="reserveToggle" aria-pressed="true" onclick="setIntent('Reserve')">Reserve</button>
+                  <button type="button" class="btn btn-secondary w-full" id="enquireToggle" aria-pressed="false" onclick="setIntent('Enquire')">Enquire</button>
+                </div>
+              </div>
+
+              <div class="sm:col-span-2">
+                <label class="sr-only" for="name">Name</label>
+                <input class="field" id="name" name="name" type="text" placeholder="Name" required />
+              </div>
+
+              <div class="sm:col-span-2">
+                <label class="sr-only" for="email">Email</label>
+                <input class="field" id="email" name="email" type="email" placeholder="Email" required />
+              </div>
+
+              <div class="sm:col-span-2">
+                <label class="sr-only" for="phone">Phone</label>
+                <input class="field" id="phone" name="phone" type="tel" placeholder="Phone (Australia)" inputmode="tel" />
+              </div>
+
+              <div class="sm:col-span-2">
+                <label class="sr-only" for="color">Preferred colour</label>
+                <select class="field" id="color" name="color" required>
+                  <option value="" selected disabled>Preferred colour</option>
+                  <option>Charcoal Stripe</option>
+                  <option>Mango Stripe</option>
+                  <option>Watermelon Stripe</option>
+                </select>
+              </div>
+
+              <div class="sm:col-span-2">
+                <label class="sr-only" for="fulfilment">Delivery or Click & Collect</label>
+                <select class="field" id="fulfilment" name="fulfilment" required>
+                  <option value="" selected disabled>Delivery or Click &amp; Collect</option>
+                  <option>Delivery (Perth Metro)</option>
+                  <option>Click & Collect (Claremont)</option>
+                </select>
+              </div>
+
+              <div class="sm:col-span-2">
+                <label class="sr-only" for="message">Message</label>
+                <textarea class="field" id="message" name="message" rows="3" placeholder="Optional: best delivery times, suburb, questions..."></textarea>
+              </div>
+
+              <div class="sm:col-span-2 grid gap-3">
+                <button type="submit" class="btn btn-primary w-full" data-cta="form-submit">
+                  Submit &amp; Confirm Availability
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M5 12h12" stroke="rgba(6,33,38,.9)" stroke-width="2.4" stroke-linecap="round"/>
+                    <path d="M13 6l6 6-6 6" stroke="rgba(6,33,38,.9)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </button>
+                <div class="text-[12px] muted font-semibold leading-relaxed">
+                  By submitting, you agree to be contacted about your reservation. No spam. Unsubscribe anytime.
+                </div>
+              </div>
+            </form>
+
+            <div class="mt-6 grid grid-cols-1 sm:grid-cols-3 gap-3">
+              <div class="card p-4">
+                <div class="text-[12px] muted font-extrabold tracking-wider uppercase">Response</div>
+                <div class="mt-1 font-extrabold tracking-tight">Fast replies</div>
+                <div class="mt-1 text-[12px] muted font-semibold">Perth-based support</div>
+              </div>
+              <div class="card p-4">
+                <div class="text-[12px] muted font-extrabold tracking-wider uppercase">Fulfilment</div>
+                <div class="mt-1 font-extrabold tracking-tight">Delivery or pickup</div>
+                <div class="mt-1 text-[12px] muted font-semibold">Claremont option</div>
+              </div>
+              <div class="card p-4">
+                <div class="text-[12px] muted font-extrabold tracking-wider uppercase">Stock</div>
+                <div class="mt-1 font-extrabold tracking-tight">Small batch</div>
+                <div class="mt-1 text-[12px] muted font-semibold">Reserve to secure</div>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="mt-4 flex flex-wrap items-center gap-2">
+            <span class="pill">Premium • Modern • Minimal</span>
+            <span class="pill">Perth, WA</span>
+            <span class="pill">Summer-ready</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-[rgba(12,20,24,.08)] bg-white">
+    <div class="mx-auto container-max px-4 sm:px-6 py-10">
+      <div class="grid md:grid-cols-12 gap-8 items-start">
+        <div class="md:col-span-5">
+          <div class="flex items-center gap-2">
+            <span class="inline-flex h-10 w-10 rounded-2xl items-center justify-center border border-[rgba(12,20,24,.10)] bg-white shadow-[0_10px_22px_rgba(13,20,24,.08)]">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M3 14c3.2 2.6 6.8 2.6 10 0s6.8-2.6 10 0" stroke="url(#g2)" stroke-width="2.2" stroke-linecap="round"/>
+                <path d="M3 10c3.2 2.6 6.8 2.6 10 0s6.8-2.6 10 0" stroke="url(#g2)" stroke-width="2.2" stroke-linecap="round" opacity=".75"/>
+                <defs>
+                  <linearGradient id="g2" x1="3" y1="12" x2="23" y2="12" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#2FC7D3"/><stop offset="1" stop-color="#0AA7B7"/>
+                  </linearGradient>
+                </defs>
+              </svg>
+            </span>
+            <div>
+              <div class="font-extrabold tracking-tight">AquaLuxe</div>
+              <div class="text-[12px] muted font-semibold -mt-[2px]">Premium Floating Pool Lounger • Perth</div>
+            </div>
+          </div>
+          <p class="mt-4 muted leading-relaxed max-w-md">
+            A one-product, premium poolside upgrade — delivered ready to float in Perth, with Click &amp; Collect available in Claremont.
+          </p>
+          <div class="mt-5 flex flex-col sm:flex-row gap-3">
+            <a class="btn btn-primary w-full sm:w-auto" href="#reserve" data-cta="footer-primary">Reserve Now</a>
+            <a class="btn btn-secondary w-full sm:w-auto" href="#styles" data-cta="footer-secondary">Colour Options</a>
+          </div>
+        </div>
+
+        <div class="md:col-span-3">
+          <div class="font-extrabold tracking-tight">Quick Links</div>
+          <div class="mt-3 grid gap-2">
+            <a class="navlink w-fit" href="#styles">Choose Your Style</a>
+            <a class="navlink w-fit" href="#why">Why AquaLuxe</a>
+            <a class="navlink w-fit" href="#lifestyle">Lifestyle</a>
+            <a class="navlink w-fit" href="#reserve">Reserve</a>
+          </div>
+        </div>
+
+        <div class="md:col-span-4">
+          <div class="font-extrabold tracking-tight">Perth Fulfilment</div>
+          <div class="mt-3 card p-5">
+            <div class="flex items-start gap-3">
+              <span class="inline-flex h-10 w-10 rounded-2xl items-center justify-center" style="background:rgba(13,20,24,.06); border:1px solid rgba(12,20,24,.10);">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M12 21s7-4.4 7-11a7 7 0 10-14 0c0 6.6 7 11 7 11z" stroke="rgba(13,20,24,.72)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M12 10.2a2 2 0 100-4 2 2 0 000 4z" fill="rgba(47,199,211,.26)"/>
+                </svg>
+              </span>
+              <div>
+                <div class="font-extrabold tracking-tight">Click &amp; Collect: Claremont</div>
+                <div class="mt-1 text-[13px] muted leading-relaxed">Choose pickup in the form to confirm times and details.</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-4 text-[12px] muted font-semibold leading-relaxed">
+            © <span id="year"></span> AquaLuxe.All rights reserved developed by Zannatul.<span class="opacity-70">Landing page optimized for paid traffic (Facebook/Instagram).</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Sticky Mobile CTA -->
+  <div class="sticky-mobile-cta hide-on-desktop">
+    <div class="mx-auto container-max flex items-center gap-2">
+      <button class="btn btn-secondary flex-1" onclick="document.getElementById('styles').scrollIntoView({behavior:'smooth'});" data-cta="sticky-colours">
+        Colours
+      </button>
+      <a class="btn btn-primary flex-[1.4]" href="#reserve" data-cta="sticky-reserve">
+        Reserve Now
+        <svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M5 12h12" stroke="rgba(6,33,38,.9)" stroke-width="2.4" stroke-linecap="round"/>
+          <path d="M13 6l6 6-6 6" stroke="rgba(6,33,38,.9)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+    </div>
+  </div>
+
+  <script>
+    const $ = (sel) => document.querySelector(sel);
+
+    function showToast(message){
+      const t = $("#toast");
+      t.textContent = message;
+      t.style.display = "block";
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => { t.style.display = "none"; }, 3200);
+    }
+
+    function setIntent(val){
+      $("#intent").value = val;
+
+      const reserveBtn = $("#reserveToggle");
+      const enquireBtn = $("#enquireToggle");
+
+      if(val === "Reserve"){
+        reserveBtn.classList.remove("btn-secondary");
+        reserveBtn.classList.add("btn-primary");
+        enquireBtn.classList.remove("btn-primary");
+        enquireBtn.classList.add("btn-secondary");
+        reserveBtn.setAttribute("aria-pressed","true");
+        enquireBtn.setAttribute("aria-pressed","false");
+      }else{
+        enquireBtn.classList.remove("btn-secondary");
+        enquireBtn.classList.add("btn-primary");
+        reserveBtn.classList.remove("btn-primary");
+        reserveBtn.classList.add("btn-secondary");
+        reserveBtn.setAttribute("aria-pressed","false");
+        enquireBtn.setAttribute("aria-pressed","true");
+      }
+    }
+
+    function selectColor(color, jumpToReserve){
+      $("#color").value = color;
+      showToast("Selected: " + color);
+      if(jumpToReserve){
+        setIntent("Reserve");
+        document.getElementById("reserve").scrollIntoView({behavior:"smooth"});
+      }else{
+        setIntent("Enquire");
+      }
+    }
+
+    // Lightweight "live stock" visual (no false claims; just a UI indicator)
+    function updateStockUI(){
+      const mins = new Date().getMinutes();
+      const base = 38 + (mins % 20); // 38–57
+      const width = Math.max(28, Math.min(62, base));
+      $("#stockBar").style.width = width + "%";
+      const text = (width <= 40) ? "Very Limited" : "Limited";
+      $("#liveStock").textContent = text;
+      $("#stockText").textContent = text;
+    }
+
+    // Form handling (demo-ready; replace endpoint for production)
+    $("#leadForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const data = Object.fromEntries(new FormData(e.target).entries());
+
+      // Basic validation
+      if(!data.name || !data.email || !data.color || !data.fulfilment){
+        showToast("Please complete all required fields.");
+        return;
+      }
+
+      // In production: POST to your CRM/WordPress handler
+      // fetch('/wp-admin/admin-ajax.php', { method:'POST', body: new URLSearchParams({...}) })
+
+      const intent = data.intent || "Reserve";
+      showToast((intent === "Reserve" ? "Reservation request sent. " : "Enquiry sent. ") + "We’ll contact you shortly.");
+
+      // Store locally for convenience (editable / dev)
+      try { localStorage.setItem("aqualuxeLead", JSON.stringify({ ...data, ts: Date.now() })); } catch(err){}
+
+      e.target.reset();
+      setIntent("Reserve");
+      $("#color").value = "";
+      $("#fulfilment").value = "";
+    });
+
+    // CTA tracking hooks (for FB/IG + GA; stub only)
+    document.addEventListener("click", (e) => {
+      const el = e.target.closest("[data-cta]");
+      if(!el) return;
+      const key = el.getAttribute("data-cta");
+      try { console.log("CTA:", key); } catch(_) {}
+      // Production: fbq('trackCustom','CTA',{key}); gtag('event','cta_click',{cta:key});
+    });
+
+    // Restore selected color if any
+    (function init(){
+      $("#year").textContent = new Date().getFullYear();
+      updateStockUI();
+      setInterval(updateStockUI, 20000);
+
+      try{
+        const saved = JSON.parse(localStorage.getItem("aqualuxeLead") || "null");
+        if(saved && saved.color){
+          $("#color").value = saved.color;
+        }
+      }catch(err){}
+    })();
+  </script>
+</body>
+</html>

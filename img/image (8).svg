@@ -1,0 +1,6 @@
+<svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+                <path d="M4 7h12l4 4v6a2 2 0 01-2 2H6a2 2 0 01-2-2V7z" stroke="rgba(13,20,24,.74)" stroke-width="2" stroke-linejoin="round"></path>
+                <path d="M4 7l4-4h6l2 4" stroke="rgba(13,20,24,.74)" stroke-width="2" stroke-linejoin="round"></path>
+                <path d="M7 19a2 2 0 100-4 2 2 0 000 4z" fill="rgba(47,199,211,.40)"></path>
+                <path d="M17 19a2 2 0 100-4 2 2 0 000 4z" fill="rgba(47,199,211,.40)"></path>
+              </svg>
